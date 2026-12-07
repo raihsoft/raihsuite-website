@@ -32,6 +32,31 @@ const nextConfig = {
       },
     ];
   },
+
+  async redirects() {
+    return [
+      {
+        source: '/ilu',
+        destination: '/',
+        permanent: false,
+      },
+      {
+        source: '/ilu/:path*',
+        destination: '/',
+        permanent: false,
+      },
+      {
+        source: '/donate',
+        destination: '/',
+        permanent: false,
+      },
+      {
+        source: '/donation',
+        destination: '/',
+        permanent: false,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
